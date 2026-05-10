@@ -14,6 +14,7 @@ function App() {
       <p className="tip">
         Please try pressing <code>F12</code> to open the devTool
       </p>
+      <h2>Hello world!</h2>
       <div className="actions">
         <div className="action">
           <a href="https://electron-vite.org/" target="_blank" rel="noreferrer">
@@ -25,6 +26,9 @@ function App() {
             Send IPC
           </a>
         </div>
+      </div>
+      <div className='text-4xl font-bold text-blue-500'>
+        Hello world with Tailwind CSS
       </div>
       <Versions></Versions>
     </>
