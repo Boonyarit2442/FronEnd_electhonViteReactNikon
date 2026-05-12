@@ -27,9 +27,7 @@ function App() {
           </a>
         </div>
       </div>
-      <div className='text-4xl font-bold text-blue-500'>
-        Hello world with Tailwind CSS
-      </div>
+      <div className="text-4xl font-bold text-blue-500">Hello world with Tailwind CSS</div>
       <Versions></Versions>
     </>
   )
